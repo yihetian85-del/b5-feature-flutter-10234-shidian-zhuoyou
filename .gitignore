@@ -1,0 +1,25 @@
+# Dart / Flutter
+**/.dart_tool/
+**/build/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/coverage/
+**/doc/api/
+
+# IDE / OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.swp
+*.log
+
+# Local verification scratch
+/tmp/
+**/android/local.properties
+**/test-results/
+**/screenshots/
